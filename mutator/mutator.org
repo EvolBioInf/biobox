@@ -72,11 +72,11 @@
   var optV = flag.Bool("v", false, "version")
   var optM = flag.Float64("m", 0.01, "mutation rate")
   var optP = flag.String("p", "", "positions to be mutated; " +
-	  "comma-separated, one-based")
+  	  "comma-separated, one-based")
   var optN = flag.Int("n", 0, "number of mutations")
   var optPP = flag.Bool("P", false, "protein instead of DNA")
-  var optS = flag.Int("s", 0, "seed for random number genrator; " +
-	  "default: internal")
+  var optS = flag.Int("s", 0, "seed for random number " +
+  	"generator (default internal)")
 #+end_src
 #+begin_src latex
   We import \texttt{flag}.

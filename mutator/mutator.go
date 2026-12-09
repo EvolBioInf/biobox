@@ -77,8 +77,8 @@ func main() {
 		"comma-separated, one-based")
 	var optN = flag.Int("n", 0, "number of mutations")
 	var optPP = flag.Bool("P", false, "protein instead of DNA")
-	var optS = flag.Int("s", 0, "seed for random number genrator; "+
-		"default: internal")
+	var optS = flag.Int("s", 0, "seed for random number "+
+		"generator (default internal)")
 	flag.Parse()
 	if *optV {
 		util.PrintInfo("mutator")
