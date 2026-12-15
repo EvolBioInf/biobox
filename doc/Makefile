@@ -24,8 +24,8 @@ biobox.pdf: $(src) rd1.ps rd2.ps cov.tex
 	latex biobox
 	dvipdf -dALLOWPSTRANSPARENCY biobox
 publish: biobox.pdf
-	if [ -d ~/WinHome/nextCloud/ ]; then \
-		cp biobox.pdf ~/WinHome/nextCloud/docs/; \
+	if [ -d ~/WinHome/Nextcloud/ ]; then \
+		cp biobox.pdf ~/WinHome/Nextcloud/docs/; \
 	fi
 #	gh release create "${version}" <deb_file>
 publish-update:
